@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1115"><title>2026-12-11 盘前参考</title>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#0f1115;color:#e6e9ef;padding:16px 14px 48px;
+max-width:560px;margin:0 auto;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.hd{display:flex;justify-content:space-between;align-items:baseline;color:#8b93a3;font-size:13px}
+h1{font-size:15px;font-weight:600;color:#8b93a3;margin:6px 0 14px;letter-spacing:.5px}
+.verdict{border-radius:14px;padding:18px;margin-bottom:16px;border:1px solid #252a34;background:#171a21}
+.verdict.yes{border-color:rgba(61,220,151,.45);background:linear-gradient(180deg,rgba(61,220,151,.12),#171a21)}
+.verdict.no{border-color:rgba(255,92,122,.4);background:linear-gradient(180deg,rgba(255,92,122,.10),#171a21)}
+.big{font-size:30px;font-weight:800;letter-spacing:1px;line-height:1.2}
+.verdict.yes .big{color:#3ddc97}.verdict.no .big{color:#ff5c7a}
+.sub{color:#8b93a3;font-size:13px;margin-top:6px}
+.funnel{display:flex;gap:6px;margin:14px 0 18px}
+.funnel div{flex:1;background:#171a21;border:1px solid #252a34;border-radius:10px;padding:10px 6px;text-align:center}
+.funnel b{display:block;font-size:20px;font-weight:700}
+.funnel span{font-size:11px;color:#8b93a3;display:block;margin-top:2px}
+h2{font-size:13px;color:#8b93a3;font-weight:600;margin:22px 0 8px;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#171a21;
+border:1px solid #252a34;border-radius:10px;overflow:hidden}
+th,td{padding:8px 9px;text-align:right;border-bottom:1px solid #252a34}
+th:first-child,td:first-child{text-align:left}
+th{font-size:11px;color:#8b93a3;font-weight:500;background:#1b1f27}
+tr:last-child td{border-bottom:none}
+.ok{color:#3ddc97}.no{color:#ff5c7a}.dim{color:#8b93a3;font-size:12px}
+.ban{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ban span{font-size:13px;background:rgba(255,92,122,.12);color:#ff9aad;
+border:1px solid rgba(255,92,122,.3);border-radius:8px;padding:6px 10px}
+.foot{margin-top:28px;font-size:11px;color:#5e6779;line-height:1.7;
+border-top:1px solid #252a34;padding-top:14px}
+a{color:#5aa9ff;text-decoration:none}
+ul{padding-left:18px}li{margin:6px 0}</style></head><body>
+<div class="hd"><span>盘前参考 · 回调买入模型</span><span>2026-12-11</span></div>
+<h1>2026-12-11 交易日 ｜ 数据截至 2026-12-10 收盘</h1>
+<div class="verdict no"><div class="big">今日不做</div><div class="sub">观察池 0 只 —— 没有符合条件的标的，空仓就是仓位</div></div>
+<div class="funnel">
+<div><b>124</b><span>行业</span></div>
+<div><b>5</b><span>通过板块</span></div>
+<div><b>3</b><span>过形态</span></div>
+<div><b>0</b><span>达标</span></div>
+</div>
+<h2>通过筛选的板块</h2>
+<table><tr><th>板块</th><th>涨幅</th><th>5日亿</th><th>20日亿</th><th>宽度</th></tr><tr><td>个护用品</td><td>+2.38%</td><td>11.9</td><td>56.5</td><td>12/12</td></tr><tr><td>白酒Ⅱ</td><td>+1.29%</td><td>21.4</td><td>45.6</td><td>19/19</td></tr><tr><td>饮料乳品</td><td>+1.44%</td><td>9.6</td><td>4.0</td><td>25/26</td></tr><tr><td>非白酒</td><td>+2.67%</td><td>3.3</td><td>3.5</td><td>16/16</td></tr><tr><td>房屋建设Ⅱ</td><td>+0.40%</td><td>4.9</td><td>0.5</td><td>7/8</td></tr></table>
+<h2>个股层</h2>
+<table><tr><th>名称</th><th>现价</th><th>量比</th><th>成交额</th><th>被砍原因</th></tr><tr><td>贵州茅台</td><td>1525.52</td><td>0.72</td><td>44.2亿</td><td class="dim" style="text-align:right">上方仅 +0.6%，R=0.1 &lt; 2</td></tr><tr><td>泉阳泉</td><td>9.04</td><td>0.94</td><td>2.7亿</td><td class="dim" style="text-align:right">成交额 2.7 亿 &lt; 3 亿</td></tr><tr><td>中国建筑</td><td>4.72</td><td>0.86</td><td>8.9亿</td><td class="dim" style="text-align:right">上方仅 +0.8%，R=0.2 &lt; 2</td></tr></table>
+<h2>今日禁区</h2>
+<div class="ban"><span>9:30–9:45 不下单</span><span>不追涨幅&gt;5%</span>
+<span>不打板</span><span>不补仓亏损票</span><span>不买没有进池的票</span></div>
+<div class="foot">数据为收盘后快照，非实时行情。规则固化在 screen_daily.py，可改参数。<br>
+本页是规则输出，不是投资建议；下单决策与后果由本人承担。<br><a href='archive/index.html'>历史存档 →</a></div>
+</body></html>
